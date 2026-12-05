@@ -24,6 +24,7 @@ export default tseslint.config(
       'audit-output*',
       'backups',
       'public',
+      'desktop-app',
       // Standalone design reference / old prototypes: not part of the app build
       // (tsconfig only includes `src`, Vite never bundles them).
       'website-ui-design',
